@@ -28,6 +28,7 @@
         }
     },
     "require": {
+        "elgg/elgg": "^7.0",
         "php": ">=8.3",
         "ext-curl": "*",
         "ext-intl": "*",
