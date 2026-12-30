@@ -30,7 +30,6 @@ foreach ($entities as $entity) {
 		}
 
 		$comment = new \ElggComment();
-		$comment->subtype = 'comment';
 		$comment->owner_guid = $owner->guid;
 		$comment->container_guid = $entity->guid;
 		$comment->description = $faker->text(rand(25, 1000));
@@ -44,7 +43,6 @@ foreach ($entities as $entity) {
 				$owner = $users[array_rand($users, 1)];
 				if ($comment->canComment($owner->guid)) {
 					$reply = new \ElggComment();
-					$reply->subtype = 'comment';
 					$reply->owner_guid = $owner->guid;
 					$reply->container_guid = $comment->guid;
 					$reply->description = $faker->text(rand(25, 1000));
