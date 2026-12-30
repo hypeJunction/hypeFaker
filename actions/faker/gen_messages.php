@@ -27,8 +27,8 @@ foreach ($senders as $sender) {
 		$body = $faker->text(1000);
 		$message_to = new ElggObject();
 		$message_sent = new ElggObject();
-		$message_to->subtype = 'messages';
-		$message_sent->subtype = 'messages';
+		$message_to->setSubtype('messages');
+		$message_sent->setSubtype('messages');
 		$message_to->owner_guid = $recipient_guid;
 		$message_to->container_guid = $recipient_guid;
 		$message_sent->owner_guid = $sender_guid;

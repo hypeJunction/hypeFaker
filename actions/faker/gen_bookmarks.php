@@ -22,7 +22,7 @@ for ($i = 0; $i < $count; $i++) {
 		$access_array = get_write_access_array($owner->guid);
 		$access_id = array_rand($access_array, 1);
 		$bookmark = new ElggObject();
-		$bookmark->subtype = 'bookmarks';
+		$bookmark->setSubtype('bookmarks');
 		$bookmark->owner_guid = $owner->guid;
 		$bookmark->container_guid = $container->guid;
 		$bookmark->title = $faker->sentence(6);
